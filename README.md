@@ -24,12 +24,29 @@ claude-code-place/
 
 ## 🚀 Быстрый старт
 
-### 1. Клонирование репозитория
+### Вариант 1: Первая установка (репозиторий ещё не на GitHub)
+
+Если вы впервые настраиваете этот marketplace:
+
+1. **Локальная установка:** Следуйте инструкциям в [QUICKSTART.md](QUICKSTART.md)
+2. **Публикация на GitHub:** Следуйте инструкциям в [PUBLISH.md](PUBLISH.md)
+
+### Вариант 2: Установка с готового GitHub репозитория
+
+Если репозиторий уже опубликован на GitHub:
 
 ```bash
 # Клонируйте репозиторий в удобное место
 git clone https://github.com/YOUR_USERNAME/claude-code-place.git
 cd claude-code-place
+
+# Запустите скрипт установки
+# Windows (PowerShell от администратора):
+.\install-windows.ps1
+
+# Linux/macOS:
+chmod +x install-unix.sh
+./install-unix.sh
 ```
 
 ### 2. Установка скиллов
