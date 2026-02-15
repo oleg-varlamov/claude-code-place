@@ -1,0 +1,40 @@
+{
+  "name": "my-marketplace",
+  "owner": {
+    "name": "Your Name",
+    "email": "your.email@example.com"
+  },
+  "metadata": {
+    "description": "My personal collection of Claude Code plugins and skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "review-plugin",
+      "source": "./plugins/review-plugin",
+      "description": "Adds a /review skill for quick code reviews",
+      "version": "1.0.0",
+      "author": {
+        "name": "Your Name"
+      }
+    },
+    {
+      "name": "formatter-plugin",
+      "source": "./plugins/formatter-plugin",
+      "description": "Code formatting commands for various languages",
+      "version": "1.0.0",
+      "author": {
+        "name": "Your Name"
+      }
+    },
+    {
+      "name": "deployment-plugin",
+      "source": "./plugins/deployment-plugin",
+      "description": "Deployment automation agents",
+      "version": "1.0.0",
+      "author": {
+        "name": "Your Name"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "extraKnownMarketplaces": {
+    "my-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "username/my-claude-code-marketplace"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "review-plugin@my-marketplace": false,
+    "formatter-plugin@my-marketplace": false,
+    "deployment-plugin@my-marketplace": false
+  }
+}

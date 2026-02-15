@@ -1,0 +1,32 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Shell scripts should always use LF
+*.sh text eol=lf
+
+# Windows scripts should always use CRLF
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Documents
+*.md text
+*.txt text
+
+# JSON/YAML
+*.json text
+*.yaml text
+*.yml text
+
+# Source code
+*.js text
+*.ts text
+*.jsx text
+*.tsx text
+*.py text
+*.java text
+*.cs text
+*.cpp text
+*.c text
+*.h text
+*.hpp text

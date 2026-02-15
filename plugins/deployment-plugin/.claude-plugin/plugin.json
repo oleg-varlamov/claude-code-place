@@ -1,0 +1,5 @@
+{
+  "name": "deployment-plugin",
+  "description": "Deployment automation agents for various platforms",
+  "version": "1.0.0"
+}
