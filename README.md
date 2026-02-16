@@ -19,23 +19,6 @@ SOLID принципы, TDD, clean code практики и профессион
 
 **Использование:** `@skills/ddd-clean-architecture-and-solid`
 
-## Установка
-
-Создайте символические ссылки на скиллы:
-
-**Windows (PowerShell от администратора):**
-```powershell
-New-Item -ItemType SymbolicLink `
-  -Path "$env:USERPROFILE\.claude\skills\ddd-clean-architecture-and-solid" `
-  -Target "D:\github\claude-code-place\skills\ddd-clean-architecture-and-solid"
-```
-
-**Linux/macOS:**
-```bash
-ln -s ~/path/to/claude-code-place/skills/ddd-clean-architecture-and-solid \
-  ~/.claude/skills/ddd-clean-architecture-and-solid
-```
-
 ## Синхронизация
 
 ```bash
